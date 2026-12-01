@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launcher icon background, shared with the gold-obsidian app family. -->
+    <color name="launcher_bg">#050401</color>
+    <color name="app_background">#08090B</color>
+</resources>
